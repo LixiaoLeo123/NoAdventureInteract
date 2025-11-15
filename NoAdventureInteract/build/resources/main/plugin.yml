@@ -1,0 +1,6 @@
+name: NoAdventureInteract
+version: 1.0.0
+main: org.drantiss.NoAdventureInteract
+description: no adventure block interact
+author: Drantiss
+api-version: '1.21.8'
